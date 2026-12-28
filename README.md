@@ -1,5 +1,8 @@
 # 记元 · Android
 
+> **本仓库已搬到 [origo-money](https://github.com/miloquinn/origo-money)。** 服务端、网页和手机客户端现在都在那里维护，这里只读保留。
+> 源码在 [android-native](https://github.com/miloquinn/origo-money/tree/main/android-native)，点星和提问题也请到新仓库。
+
 用手机随手记，用浏览器核对同一本账。Jetpack Compose 原生客户端，支持 Android 8 及以上。可以登录官方服务，也能直连自己的服务器。
 
 [部署服务端和网页](https://github.com/miloquinn/origo-money/blob/main/SelfHost.md) · [第一次记账](https://github.com/miloquinn/origo-money/blob/main/docs/guide.md) · [iOS 版](https://github.com/miloquinn/origo-money-ios)
